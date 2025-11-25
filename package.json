@@ -1,6 +1,6 @@
 {
   "name": "paste-perfect",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "The smartest paste cleaner for every rich text editor in 2025",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -28,8 +28,8 @@
     "paste-perfectdemo.gif"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
@@ -76,10 +76,11 @@
     "@types/react": "^18.3.3",
     "@typescript-eslint/eslint-plugin": "^7.15.0",
     "@typescript-eslint/parser": "^7.15.0",
-    "@vitest/coverage-v8": "^1.6.0",
     "@vitejs/plugin-react": "^4.2.1",
+    "@vitest/coverage-v8": "^1.6.0",
     "eslint": "^8.57.0",
     "jsdom": "^24.0.0",
+    "node-fetch": "^3.3.2",
     "prettier": "^3.3.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -96,4 +97,3 @@
   },
   "homepage": "https://github.com/Neelpatel11/paste-perfect#readme"
 }
-
